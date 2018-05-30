@@ -10,5 +10,7 @@ Hadlock, T., Kowaleski, J., Mackinnon, S. and Heaton, J.T., 2007. A novel method
 (any head fixation device that doesn't restrict the whiskers can be used)
 
 C) white diffusing glass (Edmund Optics, USA. Part number 34481)
+
 D) LED White Back-Light (LIT Energy, USA)
+
 E) High-speed camera (Basler AG, Germany. Model acA800-510uc) with focal length lens (Edmund Optics, USA. Part number 33301) 
