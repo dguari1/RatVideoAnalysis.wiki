@@ -1,0 +1,3 @@
+Whiskers Analysis can track whisker displacement in head-restricted rodents from videos recorded with high-speed cameras, typically 500 fps or more. Given the short aperture time of the camera's shutter (usually 1ms), a back-light illumination is    required to properly capture whiskers. In addition, results are significantly better when background illumination is constant.
+
+Here is a diagram of the set-up that can be used to capture videos 
