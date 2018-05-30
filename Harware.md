@@ -7,7 +7,6 @@ Here is a diagram of the set-up that can be used to capture videos and the parts
 A-B) Rat holder and poles for head fixation. See:
 
 Hadlock, T., Kowaleski, J., Mackinnon, S. and Heaton, J.T., 2007. A novel method of head fixation for the study of rodent facial function. Experimental neurology, 205(1), pp.279-282.
-(any head fixation device that doesn't restrict the whiskers can be used)
 
 C) white diffusing glass (Edmund Optics, USA. Part number 34481)
 
