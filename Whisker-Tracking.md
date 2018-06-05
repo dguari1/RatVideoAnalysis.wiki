@@ -1,0 +1,1 @@
+Before starting the processing of individual videos, the user is recommended to record a few frames of the image background (image without the animal face). The image background is required for successful tracking.    
