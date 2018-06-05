@@ -30,4 +30,10 @@ Once the folder with the frames is selected, is possible to reproduce the video 
 4. Goto Frame:
    - You can easily go to any individual frame in the recording by clicking **Video>GoTo Frame (Shift+F)** 
 
+# Background Removal
+
+Once the frames are loaded, is necessary to inform the algorithm were the frame (s) containing the background is located, this can be done by clicking **Image>Background>Load BackGround (Ctrl+B)**   
+The algorithm will take all the images in the folder and find an _average_ background which will be removed from each video frame. Here is an example of an frame after background removal. 
+<img src="https://github.com/dguari1/RatVideoAnalysis/blob/master/wiki/images/background_removed.png" width="400"><br/>  
+
 
