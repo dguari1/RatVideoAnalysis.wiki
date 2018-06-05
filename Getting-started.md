@@ -32,8 +32,9 @@ Once the folder with the frames is selected, is possible to reproduce the video 
 
 # Background Removal
 
-Once the frames are loaded, is necessary to inform the algorithm were the frame (s) containing the background is located, this can be done by clicking **Image>Background>Load BackGround (Ctrl+B)**   
+Once the frames are loaded, is necessary to inform the algorithm were the frame (s) containing the background is located, this can be done by clicking<br/> **Image>Background>Load BackGround (Ctrl+B)**   
 The algorithm will take all the images in the folder and find an _average_ background which will be removed from each video frame. Here is an example of an frame after background removal. 
 <img src="https://github.com/dguari1/RatVideoAnalysis/blob/master/wiki/images/background_removed.png" width="400"><br/>  
 
-
+Alternatively, background can be removed by threshold clicking<br/> **Image>Background>Find Threshold (Ctrl+T)**<br/>
+However, this method of background removal is not recommended unless the background illumination is perfectly constant (which is very difficult to achieve). 
