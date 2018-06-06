@@ -1,1 +1,13 @@
-place holder
+## Videos
+As mentioned, this software requires a folder with the individual video frames rather than a video. You can however use the program to extract the frames of a video file. This can be achieved by clicking <br/>
+**File>Select Video (Ctrl+V)**<br/>
+This will allow you to select a video file, a new window with a proposed folder and an estimate folder size will be opened. You can modify the desire folder location. However, it is recommended to use a new folder to store the frames. The frames will be stores as .tiff files.<br/>
+This process is slow and can take several minutes for a few seconds of high-speed videos, besides, you will use twice the memory if you keep the folder with the frames and the video file. It is recommended to set-up your camera so that it outputs individual frames instead of videos. 
+
+## Manual Marking 
+
+This software allows you to create databases of manually tracked videos, this is a lengthy process but is useful for validation of automatic results and to process difficult videos (poor whiskers visibility and/or illumination).<br/>
+Manual marking can be started after selecting a folder with the frames **(Ctrl+F)** and selecting the face center **(Ctrl+C)**. The manual marking process can be initialized by clicking <br/>
+**Analysis>Manual estimation (Ctrl+I)** <br/>
+
+After entering the manual estimation mode, you can right click on the most rostral or most caudal whisker on one side of the face. This will create a circular ROI (yellow circle) with a radius equal to the distance between the origin and the selected point 
