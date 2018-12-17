@@ -16,7 +16,7 @@ After entering the manual estimation mode, you can right click on the most rostr
 Next, you must click on the most rostral and caudal whiskers in both sides of the face, note that you can only click around the circular ROI, the software won't allow you to select a point elsewhere. When you click on a appropriate point (in the ROI), a line connecting the selected point to the origin will appear validating the point selection. Once you select the most rostral and most caudal whiskers in one side, a mid-angle line will appear. You can the move on to the next side of the face. <br/>
 <img src="https://github.com/dguari1/RatVideoAnalysis/blob/master/wiki/images/manual2.png" width="600"><br/><br/>
 
-If you make a mistake selecting a point, a simple double-click (right click) will erase all points in the current frame and will allow you to selected the whiskers again. The ROI will not be modified, it will be the same selected at the initial frame. If you want to modify the circular ROI you need to start again. <br/>
+If you make a mistake selecting a point, a simple double-click (left click) will erase all points in the current frame and will allow you to selected the whiskers again. The ROI will not be modified, it will be the same selected at the initial frame. If you want to modify the circular ROI you need to start again. <br/>
 
 One a frame is finish (blue line in both sides is present) you can move to the next frame **(Shift + D)** to continue marking, or go back to the previous frame **(Shift+A)** for corrections. <br/>
 
